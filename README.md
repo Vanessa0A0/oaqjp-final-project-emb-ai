@@ -1,2 +1,2 @@
-# coding-project-template
-This repo is for the practice project which is to be based on Embedded AI libraries. 
+#  the project name is 'Final Project'
+ the project name 'Final Project'
