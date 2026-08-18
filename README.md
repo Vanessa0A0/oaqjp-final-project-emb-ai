@@ -1,2 +1,2 @@
-# Repository for final project
-Final project
+#  the project name is 'Final Project'
+ the project name 'Final Project'
